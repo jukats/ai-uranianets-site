@@ -6,16 +6,16 @@ import {
 import { BOT_LINK, EARLY_END, LAUNCH, countdown, getPhase, payLink, type Phase } from "@/lib/phase";
 import { GalleryCarousel, type GalleryPhoto } from "@/components/gallery-carousel";
 
-const heroPhoto = "/img/01-pershyi-ekran.jpg";
-const authorPhoto = "/img/02-pro-avtorku.jpg";
+const heroPhoto = "img/01-pershyi-ekran.jpg";
+const authorPhoto = "img/02-pro-avtorku.jpg";
 
 const galleryPhotos: GalleryPhoto[] = [
-  { src: "/img/galereya-1.jpg", width: 422, height: 548, alt: "Астрологічний допис про рідкісну конфігурацію на небі із зображенням Урана" },
-  { src: "/img/galereya-2.jpg", width: 420, height: 560, alt: "Допис «Знайдіть свій рік народження» з портретом Юлії Полінчик" },
-  { src: "/img/galereya-3.jpg", width: 408, height: 500, alt: "Допис про натальну карту та ChatGPT з портретом Юлії Полінчик" },
-  { src: "/img/galereya-4.jpg", width: 426, height: 495, alt: "Астрологічний допис зі схемою фаз Місяця навколо Сонця" },
-  { src: "/img/galereya-5.jpg", width: 1000, height: 1419, alt: "Приклад астрологічної гри «Зайва доля» із завданням про чотири натальні карти" },
-  { src: "/img/galereya-6.jpg", width: 1000, height: 1504, alt: "Екран астрологічної гри з натальною картою С та секретним конвертом" },
+  { src: "img/galereya-1.jpg", width: 422, height: 548, alt: "Астрологічний допис про рідкісну конфігурацію на небі із зображенням Урана" },
+  { src: "img/galereya-2.jpg", width: 420, height: 560, alt: "Допис «Знайдіть свій рік народження» з портретом Юлії Полінчик" },
+  { src: "img/galereya-3.jpg", width: 408, height: 500, alt: "Допис про натальну карту та ChatGPT з портретом Юлії Полінчик" },
+  { src: "img/galereya-4.jpg", width: 426, height: 495, alt: "Астрологічний допис зі схемою фаз Місяця навколо Сонця" },
+  { src: "img/galereya-5.jpg", width: 1000, height: 1419, alt: "Приклад астрологічної гри «Зайва доля» із завданням про чотири натальні карти" },
+  { src: "img/galereya-6.jpg", width: 1000, height: 1504, alt: "Екран астрологічної гри з натальною картою С та секретним конвертом" },
 ];
 
 function Heading({ text, hero, as: Tag = "h2" }: { text: string; hero?: boolean; as?: "h1" | "h2" }) {
